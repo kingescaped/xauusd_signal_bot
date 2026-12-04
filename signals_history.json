@@ -4190,9 +4190,9 @@
     "sl": 3693.35,
     "open_time": "2026-12-04 15:00:00+07:00",
     "open_time_vn": "2026-12-04 16:02:24",
-    "status": "OPEN",
-    "closed_at": null,
-    "close_price": null,
+    "status": "HIT_SL",
+    "closed_at": "2026-12-04 20:30:00+07:00",
+    "close_price": 3693.35,
     "order_num": 1,
     "is_dca": false,
     "confidence": 78.4,
@@ -4211,7 +4211,8 @@
     "strategy_version": "v4.0-dual-kronos-meta",
     "model_source": "kingescaped/lvq-std-BOT@xau-h1",
     "meta_win_prob": 48.2,
-    "meta_filter_active": false
+    "meta_filter_active": false,
+    "closed_at_vn": "2026-12-04 20:30:00"
   },
   {
     "id": "XAUUSD_20261204_190244_2",
@@ -4223,9 +4224,9 @@
     "sl": 3709.84,
     "open_time": "2026-12-04 18:00:00+07:00",
     "open_time_vn": "2026-12-04 19:02:44",
-    "status": "OPEN",
-    "closed_at": null,
-    "close_price": null,
+    "status": "HIT_SL",
+    "closed_at": "2026-12-04 20:30:00+07:00",
+    "close_price": 3709.84,
     "order_num": 2,
     "is_dca": true,
     "confidence": 76.6,
@@ -4244,6 +4245,7 @@
     "strategy_version": "v4.0-dual-kronos-meta",
     "model_source": "kingescaped/lvq-std-BOT@xau-h1",
     "meta_win_prob": 47.3,
-    "meta_filter_active": false
+    "meta_filter_active": false,
+    "closed_at_vn": "2026-12-04 20:30:00"
   }
 ]
