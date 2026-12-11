@@ -4360,9 +4360,9 @@
     "sl": 47141.52,
     "open_time": "2026-12-11 18:00:00+07:00",
     "open_time_vn": "2026-12-11 18:16:39",
-    "status": "OPEN",
-    "closed_at": null,
-    "close_price": null,
+    "status": "HIT_TP",
+    "closed_at": "2026-12-11 21:30:00+07:00",
+    "close_price": 46278.37,
     "order_num": 1,
     "is_dca": false,
     "confidence": 89.8,
@@ -4381,6 +4381,7 @@
     "strategy_version": "v4.0-dual-kronos-meta",
     "model_source": "kingescaped/lvq-std-BOT@btc-m15",
     "meta_win_prob": 57.0,
-    "meta_filter_active": false
+    "meta_filter_active": false,
+    "closed_at_vn": "2026-12-11 21:30:00"
   }
 ]
